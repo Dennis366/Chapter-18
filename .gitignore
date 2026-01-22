@@ -1,0 +1,17 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Virtual environments
+ll_env/
+venv/
+env/
+pizza_env/
+
+# SQLite database
+*.sqlite3
+
+# Editor/System
+.vscode/
+.idea/
+.DS_Store
