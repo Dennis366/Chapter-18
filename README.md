@@ -66,7 +66,7 @@ cd learning_log
 python manage.py migrate
 
 
-python manage.py createsuperuser   # create an admin account
+python manage.py createsuperuser    (create an admin account)
 
 
 python manage.py runserver
@@ -103,4 +103,4 @@ python manage.py createsuperuser
 
 python manage.py runserver
 
-Repeat for pizzeria_project.
+**Repeat for pizzeria_project.**
