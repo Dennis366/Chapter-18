@@ -33,6 +33,8 @@ cd Chapter-18-projects
 cmd
 
 python -m venv venv
+
+
 venv\Scripts\activate.bat
 
 **3. Install project dependencies**
@@ -46,6 +48,8 @@ pip install -r requirements.txt
 cmd
 
 pip install django
+
+
 pip freeze > requirements.txt
 
  **4. Run a project**
@@ -57,8 +61,14 @@ Example: Learning Log
 cmd
 
 cd learning_log
+
+
 python manage.py migrate
+
+
 python manage.py createsuperuser   # create an admin account
+
+
 python manage.py runserver
 
 Open your browser to:
