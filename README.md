@@ -24,9 +24,9 @@ This repository contains the Chapter 18 Django projects from Python Crash Course
 cmd
 
 git clone https://github.com/Dennis366/Chapter-18-projects.git
+
+
 cd Chapter-18-projects
-
-
 
  **2. Create and activate a virtual environment**
 
