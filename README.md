@@ -56,7 +56,7 @@ pip freeze > requirements.txt
 
 Each project has its own manage.py and must be run separately.
 
-Example: Learning Log
+**Example: Learning Log**
 
 cmd
 
@@ -71,7 +71,7 @@ python manage.py createsuperuser   # create an admin account
 
 python manage.py runserver
 
-Open your browser to:
+**Open your browser to:**
 
 http://127.0.0.1:8000/
 
@@ -91,10 +91,16 @@ stop the server (Ctrl + C) and navigate to another project:
 
 cmd
 
-cd ..
+
 cd meal_planner
+
+
 python manage.py migrate
+
+
 python manage.py createsuperuser
+
+
 python manage.py runserver
 
 Repeat for pizzeria_project.
